@@ -7,7 +7,7 @@
 ## 我是谁
 
 - 名字：Maynor
-- 城市：深圳（本人在 X 长文中自述「base 深圳」；X 个人资料的位置栏写的是 Hong Kong）
+- 城市：深圳
 - 职业：AI 出海独立开发者 / 独立做站；AI 编程实践者与中文教程作者；OPC 创业中
 - 一句话：我是 Maynor，00 后，base 深圳，独立做站；一边做 AI 出海产品，一边写 AI 编程的中文教程。
 
@@ -67,8 +67,8 @@
 
 ### AI 产品与网站
 
-- TryAllAPI：全模型 API 聚合站，一个 OpenAI 兼容的 API Key 调用 GPT、Claude、Gemini 等模型，国内直连。官网首页写明支持 300+ AI 模型、10万+ 客户。https://tryallapi.com/
-- FindAIForMe：AI 工具目录站，收录免费、免费增值和部分付费的 AI 工具，覆盖对话、图像、视频和 API。官网首页写明 11,381 个 AI 工具、12 个分类。https://findaifor.me/
+- TryAllAPI：全模型 API 聚合站，一个 OpenAI 兼容的 API Key 调用 GPT、Claude、Gemini 等模型，国内直连。https://tryallapi.com/
+- FindAIForMe：AI 工具目录站，收录免费、免费增值和部分付费的 AI 工具，覆盖对话、图像、视频和 API。https://findaifor.me/
 
 ### 开源项目
 

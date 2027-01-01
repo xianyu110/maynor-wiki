@@ -8,6 +8,9 @@
 <meta name="author" content="Maynor">
 <meta name="theme-color" content="#080807">
 <link rel="canonical" href="https://maynor.wiki/">
+<link rel="alternate" hreflang="zh-CN" href="https://maynor.wiki/">
+<link rel="alternate" hreflang="en" href="https://maynor.wiki/en/">
+<link rel="alternate" hreflang="x-default" href="https://maynor.wiki/">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
 <meta property="og:type" content="profile">
 <meta property="og:locale" content="zh_CN">
@@ -868,6 +871,23 @@ html[data-theme="light"] .theme-toggle .icon-moon{display:block}
 @media(forced-colors:active){
  h1 em,.grad,.tl-year,.stat .v,.wall-head b,.footer-brand,.stat .v .suffix{background:none;color:CanvasText;-webkit-text-fill-color:CanvasText;filter:none}
 }
+/* language switch + 2027 goal */
+.lang-switch{display:inline-flex;align-items:center;gap:5px;flex:none;margin-left:10px;height:40px;padding:0 12px;border:1px solid var(--line2);border-radius:999px;font:12px var(--mono);letter-spacing:.04em;color:var(--dim)}
+.lang-switch a{color:var(--muted);padding:2px 1px}
+.lang-switch a:hover{color:var(--fg)}
+.lang-switch a[aria-current="page"]{color:var(--accent)}
+.goal-card{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px 48px;align-items:center;margin:0 0 28px;padding:28px 32px;border:1px solid var(--line2);border-radius:22px;background:linear-gradient(135deg,rgba(var(--accent-rgb),.10),var(--c17) 55%)}
+.goal-kicker{display:inline-block;font:12px var(--mono);letter-spacing:.14em;color:var(--accent);margin-bottom:10px}
+#goal .goal-title{margin:0;font-family:var(--serif);font-size:32px;line-height:1.35;color:var(--fg)}
+.goal-bar{position:relative;height:10px;border-radius:999px;background:rgba(var(--accent-rgb),.14);border:1px solid var(--line);overflow:hidden}
+.goal-fill{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),rgba(var(--accent-rgb),.55))}
+.goal-scale{display:flex;justify-content:space-between;margin-top:12px;font-size:13px;color:var(--muted)}
+.goal-scale b{font-family:var(--serif);font-weight:400;font-size:22px;color:var(--accent);margin-right:6px}
+.quote-original{display:block;margin-top:16px;font-family:var(--sans);font-size:15px;line-height:1.7;color:var(--dim)}
+@media(max-width:900px){.goal-card{grid-template-columns:1fr;gap:22px;padding:24px}}
+@media(max-width:720px){#goal .goal-title{font-size:26px}.goal-card{padding:22px 20px;border-radius:18px}.lang-switch{order:1;margin-left:8px;padding:0 10px}.menu-btn{order:2;margin-left:8px}.theme-toggle{order:3}}
+@media(max-width:360px){.lang-switch{padding:0 8px;font-size:11px}}
+
 </style>
 <script type="application/ld+json">
 {
@@ -898,6 +918,9 @@ html[data-theme="light"] .theme-toggle .icon-moon{display:block}
   <nav class="links" id="navLinks" aria-label="页面导航">
    <a href="#stats">数字</a><a href="#about">我是谁</a><a href="#timeline">历程</a><a href="#quotes">说过的话</a><a href="#now">Now</a><a href="#works">作品</a><a href="#trade">合作</a><a href="#contact">联系</a>
   </nav>
+   <div class="lang-switch" role="group" aria-label="语言">
+    <a href="/" lang="zh-CN" hreflang="zh-CN" aria-current="page">中</a><span aria-hidden="true">/</span><a href="/en/" lang="en" hreflang="en">EN</a>
+   </div>
    <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换主题" title="切换主题"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"/></svg></button>
 
  </div>
@@ -965,7 +988,17 @@ html[data-theme="light"] .theme-toggle .icon-moon{display:block}
 
  <section id="now"><div class="wrap">
   <div class="sec-head reveal"><span class="num">05</span><h2>Now</h2><span class="en">Currently</span></div>
-  <ol class="layout"><li class="spot reveal" style="--delay:0ms"><time datetime="2027-01"><span>2027 年 1 月</span><span aria-hidden="true">01</span></time><h3>深挖 AI 工具站和游戏站</h3><p>按 2026 年底写下的新年规划，继续往 AI 工具站和游戏站这两个品类深挖，把品类摸全；同时继续上新站、做收入多元化。</p></li><li class="spot reveal" style="--delay:90ms"><time datetime="2026-12"><span>2026 年 12 月</span><span aria-hidden="true">02</span></time><h3>启动短视频 IP「Nor出海」</h3><p>做「Nor出海」系列短视频，复刻对标账号的视频形式，拆解 AI 赚钱和出海网站案例，发布在视频号等平台。</p></li><li class="spot reveal" style="--delay:180ms"><time datetime="2026-12"><span>2026 年 12 月</span><span aria-hidden="true">03</span></time><h3>运营多个 AI 出海产品</h3><p>一个人带着几个 AI 助手同时推进多个站点：AI 工具目录 findaifor.me 在 12 月底完成首单，并把付费收录改成自动流程；其他 AI 出海网站也持续迭代。</p></li></ol>
+  <div class="goal-card spot reveal" id="goal">
+    <div class="goal-copy">
+     <span class="goal-kicker">2027 目标</span>
+     <p class="goal-title">2027 年目标：从月入 $2,000 做到月入 $10,000</p>
+    </div>
+    <div class="goal-meter">
+     <div class="goal-bar" role="img" aria-label="进度：目前月入 $2,000，目标月入 $10,000"><span class="goal-fill" style="width:20%"></span></div>
+     <div class="goal-scale"><span><b>$2,000</b> 现在</span><span><b>$10,000</b> 目标</span></div>
+    </div>
+   </div>
+   <ol class="layout"><li class="spot reveal" style="--delay:0ms"><time datetime="2027-01"><span>2027 年 1 月</span><span aria-hidden="true">01</span></time><h3>深挖 AI 工具站和游戏站</h3><p>按 2026 年底写下的新年规划，继续往 AI 工具站和游戏站这两个品类深挖，把品类摸全；同时继续上新站、做收入多元化。</p></li><li class="spot reveal" style="--delay:90ms"><time datetime="2026-12"><span>2026 年 12 月</span><span aria-hidden="true">02</span></time><h3>启动短视频 IP「Nor出海」</h3><p>做「Nor出海」系列短视频，复刻对标账号的视频形式，拆解 AI 赚钱和出海网站案例，发布在视频号等平台。</p></li><li class="spot reveal" style="--delay:180ms"><time datetime="2026-12"><span>2026 年 12 月</span><span aria-hidden="true">03</span></time><h3>运营多个 AI 出海产品</h3><p>一个人带着几个 AI 助手同时推进多个站点：AI 工具目录 findaifor.me 在 12 月底完成首单，并把付费收录改成自动流程；其他 AI 出海网站也持续迭代。</p></li></ol>
  </div></section>
 
  <section id="works"><div class="wrap">

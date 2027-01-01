@@ -14,6 +14,9 @@
 - 作品：[TryAllAPI](https://tryallapi.com/)、[findaifor.me](https://findaifor.me/) 和 GitHub 开源教程
 - 合作：我愿意卖什么 / 我愿意买什么 / 联系方式
 - [`llms.txt`](https://maynor.wiki/llms.txt)：给 AI 读的纯文本自我介绍
+- 英文版：[maynor.wiki/en/](https://maynor.wiki/en/)，内容与中文页对应，导航右上角可切换 中 / EN
+- [`/en/llms.txt`](https://maynor.wiki/en/llms.txt)：英文纯文本自我介绍
+- Now 部分有 2027 年目标：从月入 $2,000 做到月入 $10,000
 
 ## 技术说明
 
@@ -30,7 +33,7 @@ npx wrangler dev      # 本地预览
 ## 自动更新数字
 
 - `.github/workflows/update-stats.yml` 每天 UTC 01:00（北京时间 09:00）运行，也可在 Actions 页面手动触发
-- `scripts/update-stats.mjs` 读取 3 个 GitHub 仓库的 Star（awesome-openclaw-tutorial、gpt-codex、awesome-claudcode-tutorial）、X 粉丝（@MaynorAI1）和 B 站粉丝，更新 `public/index.html` 与 `public/llms.txt` 中的数字和「截至」日期
+- `scripts/update-stats.mjs` 读取 3 个 GitHub 仓库的 Star（awesome-openclaw-tutorial、gpt-codex、awesome-claudcode-tutorial）、X 粉丝（@MaynorAI1）和 B 站粉丝，更新中文页 `public/index.html`、`public/llms.txt` 和英文页 `public/en/index.html`、`public/en/llms.txt` 中的数字和截至日期
 - 某个来源获取失败或返回异常值时，保留原来的数字，不会写入 0
 - 有变化时以 github-actions 机器人提交到 `main`，提交信息为 `chore: 自动更新数字`，并随即自动部署
 
@@ -42,7 +45,7 @@ npx wrangler dev      # 本地预览
 
 ## 协作
 
-所有修改请新建分支并提 PR，合并到 `main` 后自动上线。改内容时请同步更新 `public/llms.txt`。
+所有修改请新建分支并提 PR，合并到 `main` 后自动上线。改内容时请同步更新 `public/llms.txt`、英文页 `public/en/index.html` 和 `public/en/llms.txt`。
 
 ## 联系
 

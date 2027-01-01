@@ -4,7 +4,7 @@
 
 这是我的个人主页 **[maynor.wiki](https://maynor.wiki)** 的源码。
 
-我是 00 后 AI 出海独立开发者，《OpenClaw 超级个体实操手册》作者，公众号【MaynorAI】主理人。2026 年做了 100+ 个 AI 出海网站，也把踩过的坑写成中文教程分享出来。
+我是 00 后 AI 出海独立开发者、极客智工场创始人，《OpenClaw 超级个体实操手册》作者，公众号【MaynorAI】主理人。2026 年做了 100+ 个 AI 出海网站，也把踩过的坑写成中文教程分享出来。
 
 ## 页面内容
 
@@ -18,17 +18,31 @@
 ## 技术说明
 
 - 单个自包含的 `public/index.html`：内联 CSS 和 JS，不依赖任何外部 CDN、字体或图片
-- 深色主题，适配手机
-- 部署在 Cloudflare Workers（静态资源），配置见 `wrangler.jsonc`
+- 深色亮金 / 浅色金双主题，右上角可切换，适配手机
+- 部署在 Cloudflare Workers（静态资源 + `src/index.js`），配置见 `wrangler.jsonc`
+- `www.maynor.wiki` 由 Worker 301 跳转到 `https://maynor.wiki`，路径和查询参数保持不变
+- 响应头（UTF-8 字符集、缓存策略）见 `public/_headers`
 
 ```bash
 npx wrangler dev      # 本地预览
-npx wrangler deploy   # 部署到 maynor.wiki
 ```
+
+## 自动更新数字
+
+- `.github/workflows/update-stats.yml` 每天 UTC 01:00（北京时间 09:00）运行，也可在 Actions 页面手动触发
+- `scripts/update-stats.mjs` 读取 GitHub Star（awesome-openclaw-tutorial）、X 粉丝（@MaynorAI1）和 B 站粉丝，更新 `public/index.html` 与 `public/llms.txt` 中的数字和「截至」日期
+- 某个来源获取失败或返回异常值时，保留原来的数字，不会写入 0
+- 有变化时以 github-actions 机器人提交到 `main`，提交信息为 `chore: 自动更新数字`，并随即自动部署
+
+## 自动部署
+
+- 推送到 `main`（包括合并 PR）会触发 `.github/workflows/deploy.yml`，自动部署到 maynor.wiki
+- **请勿手动上传部署**：不要在 Cloudflare 控制台手动上传文件，也不要在本地直接 `wrangler deploy`，以免覆盖线上版本
+- 所有改动走 PR，合并到 `main` 后自动上线
 
 ## 协作
 
-所有修改请新建分支并提 PR，合并到 `main` 后再部署。改内容时请同步更新 `public/llms.txt`。
+所有修改请新建分支并提 PR，合并到 `main` 后自动上线。改内容时请同步更新 `public/llms.txt`。
 
 ## 联系
 

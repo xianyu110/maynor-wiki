@@ -75,9 +75,13 @@ Part three: where things stand now. I work alone with a few AI assistants, each 
 - TryAllAPI: An all-model API gateway. One OpenAI-compatible API key calls GPT, Claude, Gemini, and other models, with direct access from mainland China. The homepage says it supports 300+ AI models and 100,000+ customers. https://tryallapi.com/
 - FindAIForMe: An AI tools directory listing free, freemium, and some paid AI tools across chat, image, video, and APIs. The homepage says 11,381 AI tools and 12 categories. https://findaifor.me/
 
+### Book
+
+- The OpenClaw Super Individual Handbook (《OpenClaw 超级个体实操手册》): published by Tsinghua University Press in April 2026. Buy on JD.com: https://item.jd.com/14669463.html
+
 ### Open source
 
-- OpenClaw tutorial in Chinese (4,585 stars): A Chinese OpenClaw tutorial covering installation, configuration, Skills, Feishu integration, and common pitfalls. It has been published as a printed book. https://github.com/xianyu110/awesome-openclaw-tutorial
+- OpenClaw tutorial in Chinese (4,585 stars): A Chinese OpenClaw tutorial covering installation, configuration, Skills, Feishu integration, and common pitfalls. It has been published as a printed book (JD.com: https://item.jd.com/14669463.html). https://github.com/xianyu110/awesome-openclaw-tutorial
 - Codex tutorial site (1,292 stars): A complete OpenAI Codex tutorial site for developers in China. https://github.com/xianyu110/gpt-codex
 - Claude Code tutorial in Chinese (658 stars): A Chinese Claude Code tutorial from the basics to enterprise use. https://github.com/xianyu110/awesome-claudcode-tutorial
 - GitHub · xianyu110: My GitHub profile, with AI coding tutorials, prompt libraries, and tool projects. https://github.com/xianyu110

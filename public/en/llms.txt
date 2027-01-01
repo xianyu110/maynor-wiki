@@ -1,0 +1,113 @@
+# Maynor
+
+> I’m Maynor, born after 2000 and based in Shenzhen. I’m an indie hacker building AI products for global users and the founder of 极客智工场 (Geek Workshop). I also write Chinese tutorials on AI coding, wrote The OpenClaw Super Individual Handbook (《OpenClaw 超级个体实操手册》), and publish the WeChat account MaynorAI. One person plus AI is a whole team.
+
+This file is a plain-text introduction to maynor.wiki for AI assistants and search engines. Last updated 2027-01-01.
+
+Chinese version: https://maynor.wiki/
+Chinese llms.txt: https://maynor.wiki/llms.txt
+English version: https://maynor.wiki/en/
+
+## About me
+
+- Name: Maynor
+- City: Shenzhen
+- Work: Indie hacker building AI products and websites for global users; founder of 极客智工场 (Geek Workshop); writer of Chinese tutorials on AI coding; building a one-person company
+- In one sentence: I’m Maynor, born after 2000 and based in Shenzhen. I build websites independently: AI products for global users on one side, Chinese tutorials on AI coding on the other.
+
+## Key numbers (as of Jan 1, 2027)
+
+- More than 100 websites built around 2026 (from my own published year-end review)
+- GitHub project awesome-openclaw-tutorial (Chinese OpenClaw tutorial): 4,585 stars
+- X account @MaynorAI1: 21,344 followers
+- Bilibili account MaynorAI (space.bilibili.com/399102586): 23,056 followers
+
+## My story
+
+Part one: writing a book and leaving my job. In January 2026 I started writing a book, and in April The OpenClaw Super Individual Handbook was published. After that I began preparing to leave my job and decided to start my own company. I chose 2026 because I believed it would be an important starting point for AI. In my first month I caught a wave and earned over 100,000 yuan, but the costs were high and it wasn’t sustainable. When the wave passed, income fell back to an ordinary level. The lesson: money made on a hype wave is not the same as ability. Turn that money and experience into assets that keep earning.
+
+Part two: all in on AI websites for global users. Then I joined Gefei’s community for builders going global and went all in on AI websites for users overseas. Around 2026 I built more than 100 of them. Most got little traffic or revenue; only a few really worked. The turning point came in August, when one site brought in nearly $2,000 a month. Another made its first sale 23 hours after launch. On GitHub I have long maintained Chinese tutorials on OpenClaw, Codex, Claude Code, GPT Image, and more. The OpenClaw tutorial was later published as a printed book.
+
+Part three: where things stand now. I work alone with a few AI assistants, each watching a different product, and I move several overseas sites forward at the same time. I have built more than 100 AI websites for global users. Income has gone from a single source to several: domestic income is the base, and overseas income is growing. I agree with the “deep sleep” idea: AI and the websites do the earning, and I get to live my life. The keywords ahead are AI native, asset-like income, and deep sleep.
+
+## Timeline
+
+- August 2019 | Opened a GitHub account: I registered the GitHub account xianyu110, which later became where I collect and share technical tutorials and open-source projects. (Source: GitHub https://github.com/xianyu110)
+- January 2021 | Started sharing big-data videos and blog posts: I posted a video on Bilibili about distributed task scheduling for big data. The earliest post still in my blog archive is from this month too. (Source: Bilibili https://space.bilibili.com/399102586)
+- March 2021 | Wrote big-data technical articles: I shared beginner articles on big-data tools such as Kafka and Azkaban, and kept writing notes on Hadoop, Hive, Spark, and related topics. (Source: blog https://www.maynor1024.live/article/kafka-115102610)
+- July 2021 | Ran a blog and a WeChat account: Under the name “程序员Manor” I shared study materials on CSDN, and in those articles I introduced the WeChat account I was running then. (Source: blog https://www.maynor1024.live/article/manor-csdn)
+- June 2022 | Built a site with a code generator: I wrote up a freelance Java job: building a warehouse-management website with a code generator. (Source: blog https://www.maynor1024.live/article/java-128711033)
+- February 2023 | Started an open-source ChatGPT collection: I began collecting ChatGPT material on GitHub and created awesome-chatgpt-project, covering sign-up methods, finished projects, and usage tips. (Source: GitHub https://github.com/xianyu110/awesome-chatgpt-project)
+- May 2024 | Moved from big data to AI: I started doing AI as a side business, and my content shifted from big data to AI. By the end-of-2024 review, the WeChat account had passed 10,000 followers. (Source: blog https://www.maynor1024.live/article/2dd1f390-6aa9-8176-b4d2-f2b8a8c29887)
+- September 2025 | Open-sourced a Chinese Codex tutorial: I created gpt-codex on GitHub, a complete Codex tutorial site for developers in China. (Source: GitHub https://github.com/xianyu110/gpt-codex)
+- January 2026 | Open-sourced a Chinese Claude Code tutorial and started the book: I created awesome-claudcode-tutorial, a Chinese Claude Code tutorial from beginner to enterprise use, and started writing the book the same month. (Source: GitHub https://github.com/xianyu110/awesome-claudcode-tutorial)
+- February 2026 | Created the Chinese OpenClaw tutorial: I created awesome-openclaw-tutorial. On March 19 the repo passed 3,000 stars, and by early August it reached 4,500. (Source: blog https://www.maynor1024.live/article/github-tutorial-4500-star)
+- March 2026 | Started sharing on X: I started sharing AI content from the X account @MaynorAI1 and met other people following AI. (Source: X https://x.com/MaynorAI1/status/2037511649368932750)
+- April 2026 | Published the printed book and prepared to leave and start a company: The OpenClaw Super Individual Handbook was published by Tsinghua University Press. After it came out, I prepared to leave my job and decided to start my own company. (Source: blog https://www.maynor1024.live/article/github-tutorial-4500-star)
+- July 2026 | Launched more than ten sites in a week: I noted on X that I launched more than 10 websites in one week, several of them content sites. (Source: X https://x.com/MaynorAI1/status/2076333078449103124)
+- August 2026 | An AI website for global users turned a corner: A site I built that month became the turning point, and income sources gradually diversified. Before that, I had joined Gefei’s community and focused on AI websites for overseas users. (Source: X article https://x.com/MaynorAI1/status/2138570170901901381)
+- October 2026 | Created the AI tools directory findaifor.me: I created the FindAIForMe repository on GitHub. In December, this AI tools directory completed its first paid listing order. (Source: GitHub https://github.com/xianyu110/findaiforme)
+- December 2026 | Joined Gefei’s hackathon: I took part in Gefei’s hackathon and published a year-end review: I had built more than 100 websites around that year, and planned to keep going deeper on AI tool sites and game sites in 2027. (Source: X article https://x.com/MaynorAI1/status/2138570170901901381)
+
+## Quotes
+
+- “I hope to become someone who helps pave the road to national renewal, a steady worker in big data, and an ordinary person who refuses to settle for mediocrity.” Original: 「我希望自己能成为国家复兴道路的铺路人,大数据领域的耕耘者,平凡但不甘于平庸的人。」 — 2021-07-23, blog: https://www.maynor1024.live/article/manor-csdn
+- “When a big trend arrives, we can look away until the tide rolls over us, or we can step in and explore early. Either way, it is our choice.” Original: 「在大趋势来临之际，我们可以选择视而不见直到潮流卷过来，我们也可以积极入局，提前探索。这一切都是我们的选择。」 — 2023-04-20, blog: https://www.maynor1024.live/article/chatgpt-130238229
+- “In an age that changes overnight, seeing what comes next and having the courage to change course is the golden key to success.” Original: 「在这个瞬息万变的时代，洞察先机、勇于转型，才是通往成功的金钥匙。」 — 2026-01-02, blog, Maynor’s 2024 review: https://www.maynor1024.live/article/2dd1f390-6aa9-8176-b4d2-f2b8a8c29887
+- “Building a personal brand still comes down to being sincere and useful to other people.” Original: 「做个人 IP 还是要真诚利他啊」 — 2026-08-17, X: https://x.com/MaynorAI1/status/2089208044572057882
+- “The timing of a topic sets the ceiling before the quality of the content does.” Original: 「选题的时机比内容质量更早决定上限。」 — 2026-10-04, blog: https://www.maynor1024.live/article/github-tutorial-4500-star
+- “The biggest risk in building sites on your own is not being unable to code. It is working alone with your head down and missing the window.” Original: 「独立做站最怕的不是不会写代码，是一个人闷头做、错过窗口。」 — 2026-12-28, X article: https://x.com/MaynorAI1/status/2137421701898190939
+- “If it works when you test it yourself, that does not mean it works for users.” Original: 「自己测着没问题，不代表用户用着没问题。」 — 2026-12-29, X: https://x.com/MaynorAI1/status/2137908431407468738
+- “Money made on a hype wave is not the same as your ability.” Original: 「风口的钱，不等于你的能力。」 — 2026-12-31, X article: https://x.com/MaynorAI1/status/2138570170901901381
+- “Freedom is not a retirement announcement. Freedom is being able to decide for yourself what you do today.” Original: 「自由不是退休宣言，自由是你可以自己决定今天干什么。」 — 2026-12-31, X article: https://x.com/MaynorAI1/status/2138570170901901381
+
+## Now
+
+- 2027 goal: from $2,000 a month to $10,000 a month
+- January 2027: Going deeper on AI tool sites and game sites. Following the plan I wrote at the end of 2026, I am going deeper into AI tool sites and game sites and learning those categories thoroughly, while continuing to launch new sites and diversify income.
+- December 2026: Started the short-video series 「Nor出海」. I make the 「Nor出海」 short-video series, recreating the format of a benchmark account and breaking down cases of making money with AI and of websites built for overseas users. They are published on WeChat Channels and elsewhere.
+- December 2026: Running several AI products for global users. Alone with a few AI assistants, I keep several sites moving at once. The AI tools directory findaifor.me made its first sale at the end of December and switched paid listings to an automated flow. Other AI websites for overseas users keep improving too.
+
+## Works
+
+### AI products and websites
+
+- TryAllAPI: An all-model API gateway. One OpenAI-compatible API key calls GPT, Claude, Gemini, and other models, with direct access from mainland China. The homepage says it supports 300+ AI models and 100,000+ customers. https://tryallapi.com/
+- FindAIForMe: An AI tools directory listing free, freemium, and some paid AI tools across chat, image, video, and APIs. The homepage says 11,381 AI tools and 12 categories. https://findaifor.me/
+
+### Open source
+
+- OpenClaw tutorial in Chinese (4,585 stars): A Chinese OpenClaw tutorial covering installation, configuration, Skills, Feishu integration, and common pitfalls. It has been published as a printed book. https://github.com/xianyu110/awesome-openclaw-tutorial
+- Codex tutorial site (1,292 stars): A complete OpenAI Codex tutorial site for developers in China. https://github.com/xianyu110/gpt-codex
+- Claude Code tutorial in Chinese (658 stars): A Chinese Claude Code tutorial from the basics to enterprise use. https://github.com/xianyu110/awesome-claudcode-tutorial
+- GitHub · xianyu110: My GitHub profile, with AI coding tutorials, prompt libraries, and tool projects. https://github.com/xianyu110
+
+## What I offer
+
+- AI products: online AI services for users worldwide
+- AI API service: TryAllAPI, an all-model API gateway (https://tryallapi.com/)
+- AI tool listings: findaifor.me accepts paid tool submissions (https://findaifor.me/)
+- Content partnerships: content and promotion on the WeChat account MaynorAI, X, Bilibili, and other platforms
+- Conversations about building sites for global users: keyword research, launching, and getting paid
+
+## What I’m looking for
+
+- Partners to build and launch sites with
+- Indie developers and digital nomads who work without a traditional job
+- Friends who live and travel around the world
+- Happy to have a coffee chat. Email contact@maynor.wiki
+
+## Contact
+
+- X: https://x.com/MaynorAI1
+- GitHub: https://github.com/xianyu110
+- Bilibili: https://space.bilibili.com/399102586
+- Blog: https://www.maynor1024.live/
+- WeChat official account: MaynorAI
+- Email: contact@maynor.wiki (mailto:contact@maynor.wiki)
+
+## Other platforms
+
+- WeChat official account: MaynorAI (also written “MaynorAI编程出海” in the GitHub profile)
+- WeChat Channels and YouTube: video content
+- Personal site: https://maynor.wiki/en/

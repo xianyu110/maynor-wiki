@@ -88,36 +88,61 @@ function replaceStat(html, key, value) {
   return html;
 }
 
-function updateLlms(text, values) {
-  const lines = {
+function updateLlms(text, values, lang) {
+  const lines = lang === "en" ? {
+    "github-stars": /^(- GitHub project awesome-openclaw-tutorial \(Chinese OpenClaw tutorial\): )[\d,]+( stars)$/m,
+    "x-followers": /^(- X account @MaynorAI1: )[\d,]+( followers)$/m,
+    "bilibili-followers": /^(- Bilibili account MaynorAI \(space\.bilibili\.com\/399102586\): )[\d,]+( followers)$/m,
+  } : {
     "github-stars": /^(- GitHub 开源项目 awesome-openclaw-tutorial（OpenClaw 中文教程）：)[\d,]+( Star)$/m,
     "x-followers": /^(- X 账号 @MaynorAI1：)[\d,]+( 粉丝)$/m,
     "bilibili-followers": /^(- B 站账号 MaynorAI（space\.bilibili\.com\/399102586）：)[\d,]+( 粉丝)$/m,
   };
   for (const [key, re] of Object.entries(lines)) {
-    if (!re.test(text)) throw new Error("llms.txt line missing for " + key);
+    if (!re.test(text)) throw new Error("llms line missing for " + key + " (" + lang + ")");
     if (values[key]) text = text.replace(re, (_, a, b) => a + fmt(values[key]) + b);
   }
-  const extra = {
+  const extra = lang === "en" ? {
+    "github-stars": /^(- OpenClaw tutorial in Chinese \()[\d,]+( stars\))/m,
+    "codex-stars": /^(- Codex tutorial site \()[\d,]+( stars\))/m,
+    "claude-stars": /^(- Claude Code tutorial in Chinese \()[\d,]+( stars\))/m,
+  } : {
     "github-stars": /^(- OpenClaw 中文教程（)[\d,]+( Star）：)/m,
     "codex-stars": /^(- Codex 教程站（)[\d,]+( Star）：)/m,
     "claude-stars": /^(- Claude Code 中文教程（)[\d,]+( Star）：)/m,
   };
   for (const [key, re] of Object.entries(extra)) {
-    if (values[key] && re.test(text)) text = text.replace(re, (_, a, b) => a + fmt(values[key]) + b);
+    if (!re.test(text)) throw new Error("llms star line missing for " + key + " (" + lang + ")");
+    if (values[key]) text = text.replace(re, (_, a, b) => a + fmt(values[key]) + b);
   }
   return text;
 }
 
-const htmlPath = new URL("../public/index.html", import.meta.url);
-const llmsPath = new URL("../public/llms.txt", import.meta.url);
-let html = await readFile(htmlPath, "utf8");
-let llms = await readFile(llmsPath, "utf8");
+const pages = [
+  {
+    lang: "zh",
+    htmlPath: new URL("../public/index.html", import.meta.url),
+    llmsPath: new URL("../public/llms.txt", import.meta.url),
+  },
+  {
+    lang: "en",
+    htmlPath: new URL("../public/en/index.html", import.meta.url),
+    llmsPath: new URL("../public/en/llms.txt", import.meta.url),
+  },
+];
 
+for (const page of pages) {
+  page.html = await readFile(page.htmlPath, "utf8");
+  page.llms = await readFile(page.llmsPath, "utf8");
+  for (const src of sources) currentValue(page.html, src.key);
+  updateLlms(page.llms, {}, page.lang);
+}
+
+const zh = pages[0];
 const next = {};
 const changed = [];
 for (const src of sources) {
-  const old = currentValue(html, src.key);
+  const old = currentValue(zh.html, src.key);
   let got = null;
   let failed = false;
   try {
@@ -138,20 +163,36 @@ for (const src of sources) {
 }
 
 if (changed.length) {
-  for (const key of changed) html = replaceStat(html, key, next[key]);
-  llms = updateLlms(llms, next);
   const iso = today();
   const [y, m, d] = iso.split("-").map(Number);
   const cn = y + " 年 " + m + " 月 " + d + " 日";
-  html = html.replace(/(<time data-stat-date="iso">)[^<]*(<\/time>)/g, "$1" + iso + "$2");
-  html = html.replace(/(<span data-stat-date="cn">)[^<]*(<\/span>)/g, "$1" + cn + "$2");
-  llms = llms.replace(/(## 关键数字（截至 )[\d-]+(）)/, "$1" + iso + "$2");
-  for (const src of sources) {
-    const v = currentValue(html, src.key);
-    if (!sane(v)) throw new Error("refusing to write invalid value for " + src.key);
+  const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  const en = months[m - 1] + " " + d + ", " + y;
+  for (const page of pages) {
+    let html = page.html;
+    let llms = page.llms;
+    for (const key of changed) html = replaceStat(html, key, next[key]);
+    llms = updateLlms(llms, next, page.lang);
+    if (page.lang === "en") {
+      html = html.replace(/(<time data-stat-date="en">)[^<]*(<\/time>)/g, "$1" + en + "$2");
+      html = html.replace(/(<span data-stat-date="en">)[^<]*(<\/span>)/g, "$1" + en + "$2");
+      llms = llms.replace(/(## Key numbers \(as of )[^)]+(\))/, "$1" + en + "$2");
+    } else {
+      html = html.replace(/(<time data-stat-date="iso">)[^<]*(<\/time>)/g, "$1" + iso + "$2");
+      html = html.replace(/(<span data-stat-date="cn">)[^<]*(<\/span>)/g, "$1" + cn + "$2");
+      llms = llms.replace(/(## 关键数字（截至 )[\d-]+(）)/, "$1" + iso + "$2");
+    }
+    for (const src of sources) {
+      const v = currentValue(html, src.key);
+      if (!sane(v)) throw new Error("refusing to write invalid value for " + src.key);
+    }
+    page.html = html;
+    page.llms = llms;
   }
-  await writeFile(htmlPath, html);
-  await writeFile(llmsPath, llms);
+  for (const page of pages) {
+    await writeFile(page.htmlPath, page.html);
+    await writeFile(page.llmsPath, page.llms);
+  }
   console.log("updated: " + changed.join(", ") + " date " + iso);
 } else {
   console.log("no changes");

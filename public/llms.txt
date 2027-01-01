@@ -72,9 +72,13 @@
 - TryAllAPI：全模型 API 聚合站，一个 OpenAI 兼容的 API Key 调用 GPT、Claude、Gemini 等模型，国内直连。官网首页写明支持 300+ AI 模型、10万+ 客户。https://tryallapi.com/
 - FindAIForMe：AI 工具目录站，收录免费、免费增值和部分付费的 AI 工具，覆盖对话、图像、视频和 API。官网首页写明 11,381 个 AI 工具、12 个分类。https://findaifor.me/
 
+### 著作
+
+- 《OpenClaw 超级个体实操手册》：2026 年 4 月由清华大学出版社出版。京东购买：https://item.jd.com/14669463.html
+
 ### 开源项目
 
-- OpenClaw 中文教程（4,585 Star）：从安装、配置、Skills、飞书接入到避坑的 OpenClaw 中文教程，已出版纸质书。https://github.com/xianyu110/awesome-openclaw-tutorial
+- OpenClaw 中文教程（4,585 Star）：从安装、配置、Skills、飞书接入到避坑的 OpenClaw 中文教程，已出版纸质书（京东：https://item.jd.com/14669463.html）。https://github.com/xianyu110/awesome-openclaw-tutorial
 - Codex 教程站（1,292 Star）：面向国内开发者的 OpenAI Codex 完整教程网站。https://github.com/xianyu110/gpt-codex
 - Claude Code 中文教程（658 Star）：从零基础到企业级应用的 Claude Code 中文教程。https://github.com/xianyu110/awesome-claudcode-tutorial
 - GitHub · xianyu110：我的 GitHub 主页，收录 AI 编程教程、提示词库和工具项目。https://github.com/xianyu110

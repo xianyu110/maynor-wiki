@@ -12,7 +12,9 @@
 - 我是谁 / Now（现在在做什么）
 - 历程（2019 至今）和「说过的话」
 - 作品：[TryAllAPI](https://tryallapi.com/)、[findaifor.me](https://findaifor.me/) 和 GitHub 开源教程
+- 著作：《OpenClaw 超级个体实操手册》（[京东购买](https://item.jd.com/14669463.html)）
 - 合作：我愿意卖什么 / 我愿意买什么 / 联系方式
+- 分享：中英文页均可一键分享到 X、微博、微信（二维码）、LinkedIn、Telegram、Facebook，或复制链接、调用系统分享
 - [`llms.txt`](https://maynor.wiki/llms.txt)：给 AI 读的纯文本自我介绍
 - 英文版：[maynor.wiki/en/](https://maynor.wiki/en/)，内容与中文页对应，导航右上角可切换 中 / EN
 - [`/en/llms.txt`](https://maynor.wiki/en/llms.txt)：英文纯文本自我介绍

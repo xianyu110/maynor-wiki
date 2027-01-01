@@ -30,7 +30,7 @@ npx wrangler dev      # 本地预览
 ## 自动更新数字
 
 - `.github/workflows/update-stats.yml` 每天 UTC 01:00（北京时间 09:00）运行，也可在 Actions 页面手动触发
-- `scripts/update-stats.mjs` 读取 GitHub Star（awesome-openclaw-tutorial）、X 粉丝（@MaynorAI1）和 B 站粉丝，更新 `public/index.html` 与 `public/llms.txt` 中的数字和「截至」日期
+- `scripts/update-stats.mjs` 读取 3 个 GitHub 仓库的 Star（awesome-openclaw-tutorial、gpt-codex、awesome-claudcode-tutorial）、X 粉丝（@MaynorAI1）和 B 站粉丝，更新 `public/index.html` 与 `public/llms.txt` 中的数字和「截至」日期
 - 某个来源获取失败或返回异常值时，保留原来的数字，不会写入 0
 - 有变化时以 github-actions 机器人提交到 `main`，提交信息为 `chore: 自动更新数字`，并随即自动部署
 

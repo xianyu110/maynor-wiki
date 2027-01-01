@@ -15,7 +15,7 @@
 
 - 2026 年前后做过 100 多个网站（本人公开发布的年度复盘）
 - GitHub 开源项目 awesome-openclaw-tutorial（OpenClaw 中文教程）：4,585 Star
-- X 账号 @MaynorAI1：21,345 粉丝
+- X 账号 @MaynorAI1：21,344 粉丝
 - B 站账号 MaynorAI（space.bilibili.com/399102586）：23,056 粉丝
 
 ## 我的故事

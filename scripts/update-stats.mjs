@@ -23,10 +23,10 @@ async function getJson(url, headers = {}) {
   }
 }
 
-async function githubStars() {
+async function githubStars(repo) {
   const headers = { "User-Agent": "maynor-wiki-stats", Accept: "application/vnd.github+json" };
   if (process.env.GITHUB_TOKEN) headers.Authorization = "Bearer " + process.env.GITHUB_TOKEN;
-  const data = await getJson("https://api.github.com/repos/xianyu110/awesome-openclaw-tutorial", headers);
+  const data = await getJson("https://api.github.com/repos/xianyu110/" + repo, headers);
   return sane(data.stargazers_count);
 }
 
@@ -45,7 +45,9 @@ async function xFollowers() {
 }
 
 const sources = [
-  { key: "github-stars", name: "GitHub Star", get: githubStars },
+  { key: "github-stars", name: "GitHub Star", get: () => githubStars("awesome-openclaw-tutorial") },
+  { key: "codex-stars", name: "Codex 教程 Star", get: () => githubStars("gpt-codex"), listOnly: true },
+  { key: "claude-stars", name: "Claude Code 教程 Star", get: () => githubStars("awesome-claudcode-tutorial"), listOnly: true },
   { key: "x-followers", name: "X 粉丝", get: xFollowers },
   { key: "bilibili-followers", name: "B 站粉丝", get: bilibiliFollowers },
 ];
@@ -96,9 +98,13 @@ function updateLlms(text, values) {
     if (!re.test(text)) throw new Error("llms.txt line missing for " + key);
     if (values[key]) text = text.replace(re, (_, a, b) => a + fmt(values[key]) + b);
   }
-  if (values["github-stars"]) {
-    const starLine = /^(- OpenClaw 中文教程（)[\d,]+( Star）：)/m;
-    if (starLine.test(text)) text = text.replace(starLine, (_, a, b) => a + fmt(values["github-stars"]) + b);
+  const extra = {
+    "github-stars": /^(- OpenClaw 中文教程（)[\d,]+( Star）：)/m,
+    "codex-stars": /^(- Codex 教程站（)[\d,]+( Star）：)/m,
+    "claude-stars": /^(- Claude Code 中文教程（)[\d,]+( Star）：)/m,
+  };
+  for (const [key, re] of Object.entries(extra)) {
+    if (values[key] && re.test(text)) text = text.replace(re, (_, a, b) => a + fmt(values[key]) + b);
   }
   return text;
 }

@@ -11,12 +11,12 @@
 - 职业：AI 出海独立开发者 / 独立做站；极客智工场创始人；AI 编程实践者与中文教程作者；OPC 创业中
 - 一句话：我是 Maynor，00 后，base 深圳，独立做站；一边做 AI 出海产品，一边写 AI 编程的中文教程。
 
-## 关键数字（截至 2027-01-01）
+## 关键数字（截至 2027-01-02）
 
 - 2026 年前后做过 100 多个网站（本人公开发布的年度复盘）
-- GitHub 开源项目 awesome-openclaw-tutorial（OpenClaw 中文教程）：4,585 Star
-- X 账号 @MaynorAI1：21,344 粉丝
-- B 站账号 MaynorAI（space.bilibili.com/399102586）：23,056 粉丝
+- GitHub 开源项目 awesome-openclaw-tutorial（OpenClaw 中文教程）：4,584 Star
+- X 账号 @MaynorAI1：21,342 粉丝
+- B 站账号 MaynorAI（space.bilibili.com/399102586）：23,062 粉丝
 
 ## 我的故事
 
@@ -78,7 +78,7 @@
 
 ### 开源项目
 
-- OpenClaw 中文教程（4,585 Star）：从安装、配置、Skills、飞书接入到避坑的 OpenClaw 中文教程，已出版纸质书（京东：https://item.jd.com/14669463.html）。https://github.com/xianyu110/awesome-openclaw-tutorial
+- OpenClaw 中文教程（4,584 Star）：从安装、配置、Skills、飞书接入到避坑的 OpenClaw 中文教程，已出版纸质书（京东：https://item.jd.com/14669463.html）。https://github.com/xianyu110/awesome-openclaw-tutorial
 - Codex 教程站（1,292 Star）：面向国内开发者的 OpenAI Codex 完整教程网站。https://github.com/xianyu110/gpt-codex
 - Claude Code 中文教程（658 Star）：从零基础到企业级应用的 Claude Code 中文教程。https://github.com/xianyu110/awesome-claudcode-tutorial
 - GitHub · xianyu110：我的 GitHub 主页，收录 AI 编程教程、提示词库和工具项目。https://github.com/xianyu110

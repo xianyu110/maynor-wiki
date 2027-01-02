@@ -15,12 +15,12 @@ English version: https://maynor.wiki/en/
 - Work: Indie hacker building AI products and websites for global users; founder of 极客智工场 (Geek Workshop); writer of Chinese tutorials on AI coding; building a one-person company
 - In one sentence: I’m Maynor, born after 2000 and based in Shenzhen. I build websites independently: AI products for global users on one side, Chinese tutorials on AI coding on the other.
 
-## Key numbers (as of Jan 1, 2027)
+## Key numbers (as of Jan 2, 2027)
 
 - More than 100 websites built around 2026 (from my own published year-end review)
-- GitHub project awesome-openclaw-tutorial (Chinese OpenClaw tutorial): 4,585 stars
-- X account @MaynorAI1: 21,344 followers
-- Bilibili account MaynorAI (space.bilibili.com/399102586): 23,056 followers
+- GitHub project awesome-openclaw-tutorial (Chinese OpenClaw tutorial): 4,584 stars
+- X account @MaynorAI1: 21,342 followers
+- Bilibili account MaynorAI (space.bilibili.com/399102586): 23,062 followers
 
 ## My story
 
@@ -81,7 +81,7 @@ Part three: where things stand now. I work alone with a few AI assistants, each 
 
 ### Open source
 
-- OpenClaw tutorial in Chinese (4,585 stars): A Chinese OpenClaw tutorial covering installation, configuration, Skills, Feishu integration, and common pitfalls. It has been published as a printed book (JD.com: https://item.jd.com/14669463.html). https://github.com/xianyu110/awesome-openclaw-tutorial
+- OpenClaw tutorial in Chinese (4,584 stars): A Chinese OpenClaw tutorial covering installation, configuration, Skills, Feishu integration, and common pitfalls. It has been published as a printed book (JD.com: https://item.jd.com/14669463.html). https://github.com/xianyu110/awesome-openclaw-tutorial
 - Codex tutorial site (1,292 stars): A complete OpenAI Codex tutorial site for developers in China. https://github.com/xianyu110/gpt-codex
 - Claude Code tutorial in Chinese (658 stars): A Chinese Claude Code tutorial from the basics to enterprise use. https://github.com/xianyu110/awesome-claudcode-tutorial
 - GitHub · xianyu110: My GitHub profile, with AI coding tutorials, prompt libraries, and tool projects. https://github.com/xianyu110
